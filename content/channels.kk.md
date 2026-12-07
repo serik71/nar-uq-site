@@ -20,13 +20,16 @@ title: "Ресми арналар"
 
 ## Әлеуметтік желілер
 
-- **YouTube:** [Serik Ryszhanov](https://youtube.com/@serikryszhanov)
-- **Instagram:** [@serikryszhanov](https://instagram.com/serikryszhanov)
-- **TikTok:** [@serikryszhanov](https://tiktok.com/@serikryszhanov)
-- **Facebook:** [Serik Ryszhanov](https://facebook.com/serikryszhanov)
-- **Telegram:** [@serikryszhanov](https://t.me/serikryszhanov)
-- **ВКонтакте:** [Serik Ryszhanov](https://vk.com/serikryszhanov)
-- **X (Twitter):** [@serikryszhanov](https://x.com/serikryszhanov)
+- **YouTube:** [@naruqfoundation](https://www.youtube.com/@naruqfoundation)
+- **Telegram:** [@naruqfoundation](https://t.me/naruqfoundation)
+- **ВКонтакте:** [«NAR-UQ» Жеке қоры](https://vk.ru/club161933910)
+- **VK Бейне:** [«NAR-UQ» Жеке қоры](https://vkvideo.ru/@narokcomkz)
+- **Facebook:** [«NAR-UQ» Жеке қоры](https://www.facebook.com/profile.php?id=61578662954351)
+- **Instagram:** [@naruqfoundation](https://www.instagram.com/naruqfoundation/)
+- **Threads:** [@naruqfoundation](https://www.threads.com/@naruqfoundation)
+- **X (Twitter):** [@naruqfoundation](https://x.com/naruqfoundation)
+- **Дзен:** [«NAR-UQ» Жеке қоры](https://dzen.ru/naruq)
+- **TikTok:** [@naruqfoundation](https://www.tiktok.com/@naruqfoundation)
 
 ## Байланыс
 
@@ -34,4 +37,4 @@ title: "Ресми арналар"
 
 ---
 
-*Егер сіз Серік Рысжановқа немесе NAR-UQ жобасына тиесілі деп мәлімдейтін, бірақ мұнда көрсетілмеген аккаунттарды тапсаңыз — олар түпнұсқа емес. Соңғы жаңарту: 12 ақпан 2026.*
+*Егер сіз Серік Рысжановқа немесе NAR-UQ жобасына тиесілі деп мәлімдейтін, бірақ мұнда көрсетілмеген аккаунттарды тапсаңыз — олар түпнұсқа емес. Соңғы жаңарту: 7 желтоқсан 2026.*

@@ -20,13 +20,16 @@ title: "Официальные каналы"
 
 ## Социальные сети
 
-- **YouTube:** [Serik Ryszhanov](https://youtube.com/@serikryszhanov)
-- **Instagram:** [@serikryszhanov](https://instagram.com/serikryszhanov)
-- **TikTok:** [@serikryszhanov](https://tiktok.com/@serikryszhanov)
-- **Facebook:** [Serik Ryszhanov](https://facebook.com/serikryszhanov)
-- **Telegram:** [@serikryszhanov](https://t.me/serikryszhanov)
-- **ВКонтакте:** [Serik Ryszhanov](https://vk.com/serikryszhanov)
-- **X (Twitter):** [@serikryszhanov](https://x.com/serikryszhanov)
+- **YouTube:** [@naruqfoundation](https://www.youtube.com/@naruqfoundation)
+- **Telegram:** [@naruqfoundation](https://t.me/naruqfoundation)
+- **ВКонтакте:** [Частный Фонд «NAR-UQ»](https://vk.ru/club161933910)
+- **VK Видео:** [Частный Фонд «NAR-UQ»](https://vkvideo.ru/@narokcomkz)
+- **Facebook:** [Частный Фонд «NAR-UQ»](https://www.facebook.com/profile.php?id=61578662954351)
+- **Instagram:** [@naruqfoundation](https://www.instagram.com/naruqfoundation/)
+- **Threads:** [@naruqfoundation](https://www.threads.com/@naruqfoundation)
+- **X (Twitter):** [@naruqfoundation](https://x.com/naruqfoundation)
+- **Дзен:** [Частный Фонд «NAR-UQ»](https://dzen.ru/naruq)
+- **TikTok:** [@naruqfoundation](https://www.tiktok.com/@naruqfoundation)
 
 ## Связь
 
@@ -34,4 +37,4 @@ title: "Официальные каналы"
 
 ---
 
-*Если вы обнаружите аккаунты, заявляющие о принадлежности к Серику Рысжанову или проекту NAR-UQ, которые не указаны здесь — они не являются подлинными. Последнее обновление: 12 февраля 2026.*
+*Если вы обнаружите аккаунты, заявляющие о принадлежности к Серику Рысжанову или проекту NAR-UQ, которые не указаны здесь — они не являются подлинными. Последнее обновление: 7 декабря 2026.*

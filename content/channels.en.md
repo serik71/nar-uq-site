@@ -20,13 +20,16 @@ The following accounts and platforms are the **only** official channels of Serik
 
 ## Social Media
 
-- **YouTube:** [Serik Ryszhanov](https://youtube.com/@serikryszhanov)
-- **Instagram:** [@serikryszhanov](https://instagram.com/serikryszhanov)
-- **TikTok:** [@serikryszhanov](https://tiktok.com/@serikryszhanov)
-- **Facebook:** [Serik Ryszhanov](https://facebook.com/serikryszhanov)
-- **Telegram:** [@serikryszhanov](https://t.me/serikryszhanov)
-- **VKontakte:** [Serik Ryszhanov](https://vk.com/serikryszhanov)
-- **X (Twitter):** [@serikryszhanov](https://x.com/serikryszhanov)
+- **YouTube:** [@naruqfoundation](https://www.youtube.com/@naruqfoundation)
+- **Telegram:** [@naruqfoundation](https://t.me/naruqfoundation)
+- **VKontakte:** [NAR-UQ Private Foundation](https://vk.ru/club161933910)
+- **VK Video:** [NAR-UQ Private Foundation](https://vkvideo.ru/@narokcomkz)
+- **Facebook:** [NAR-UQ Private Foundation](https://www.facebook.com/profile.php?id=61578662954351)
+- **Instagram:** [@naruqfoundation](https://www.instagram.com/naruqfoundation/)
+- **Threads:** [@naruqfoundation](https://www.threads.com/@naruqfoundation)
+- **X (Twitter):** [@naruqfoundation](https://x.com/naruqfoundation)
+- **Dzen:** [NAR-UQ Private Foundation](https://dzen.ru/naruq)
+- **TikTok:** [@naruqfoundation](https://www.tiktok.com/@naruqfoundation)
 
 ## Contact
 
@@ -34,4 +37,4 @@ The following accounts and platforms are the **only** official channels of Serik
 
 ---
 
-*If you encounter accounts claiming to represent Serik Ryszhanov or the NAR-UQ project that are not listed here, they are not genuine. Last updated: February 12, 2026.*
+*If you encounter accounts claiming to represent Serik Ryszhanov or the NAR-UQ project that are not listed here, they are not genuine. Last updated: December 7, 2026.*
