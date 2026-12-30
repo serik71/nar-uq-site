@@ -2,6 +2,7 @@
 title: "Хадисоведение как институт предания"
 subtitle: "Эпистемические ограничения системы"
 description: "Исследование эпистемических ограничений хадисоведения как системы верификации предания."
+lastmod: 2026-12-30
 slug: hadisovedeniye-kak-institut-predaniya
 pdf: "/hadisovedeniye kak institut predania.pdf"
 draft: false
